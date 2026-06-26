@@ -1,0 +1,11 @@
+{
+  "name": "airdnb-review",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "slides:common-review": "node scripts/create-common-review-slides.mjs"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
